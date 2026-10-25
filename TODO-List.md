@@ -7,4 +7,4 @@ Expected logic:
 - if it is just a single season folder, fetch year from animepahe
 - if no year found in animepahe, check jikan, mal etc.
 - if still no year found but anime title from animepahe (not user provided title or folder name) has an year use it
-- if folder name already contains a year, dont change it (unless —-update-year=true is passed, introduce this new param)
+- if folder name already contains a year, dont change it (unless —-update-year is passed, introduce this new param)
