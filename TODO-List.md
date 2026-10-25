@@ -15,3 +15,4 @@
 > - To remove —-year-tags, its redundant
 
 > my-idm needs to pass —-add-years or —-update-years based on config
+> existing older downloads for same anime should be in new folder when —update-years is used, and my-idm should show file not found for them, no need to handle it
