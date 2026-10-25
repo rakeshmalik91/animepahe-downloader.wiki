@@ -3,7 +3,7 @@
 
 > Expected logic:
 > - if user has specified year manually with -—year or -y param, use it
-> - if anime folder contains multiple seasons, find all seasons from animepahe and fetch the oldest year from animepahe
+> - if anime folder contains multiple seasons, find all seasons from animepahe and fetch the oldest and latest year from animepahe. If latest year has finished airing format should be like (2017-2026) else (2017-)
 > - if it is just a single season folder, fetch year from animepahe
 > - if no year found in animepahe, check jikan, mal etc.
 > - if still no year found but anime title from animepahe (not user provided title or folder name) has an year use it
