@@ -1,5 +1,5 @@
 ## 2026.10.25
-- ~Wrong year fetched for overgeared - to check why~
+- Wrong year fetched for overgeared - to check why
 > Expected logic:
 > - if user has specified year manually with -—year or -y param, use it
 > - if anime folder contains multiple seasons, find all seasons from animepahe and fetch the oldest and latest year from animepahe. If latest year has finished airing format should be like (2017-2026) else (2017-)
